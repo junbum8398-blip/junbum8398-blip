@@ -1,33 +1,30 @@
-Hi there, I'm Junbum (박준범) 👋
+# 안녕하세요, 박준범입니다
 
-데이터 파이프라인부터 AI 연동, 웹·앱 서비스 구현까지 End-to-End로 완성하는 엔지니어입니다.
+궁금한 것은 직접 해 보며 배우고, 맡은 일은 끝까지 해 보려고 합니다.
 
-💼 Notion Portfolio: 👉 상세 포트폴리오 보러가기
-📧 Email: junbum8398@gmail.com
-🛠️ Core Tech: Python, Django, PostgreSQL, Groq LLaMA 3.3, Google Gemini, Open-Meteo, Git
-🏋️ Featured Project: NetFit (넷핏)
+- 이메일: junbum8398@gmail.com
+<!-- 포트폴리오 주소가 정해지면 아래 줄로 바꾸기
+- 포트폴리오: [웹에서 보기](주소)
+-->
 
-게이미피케이션 기반 공공 체육시설 & 듀얼 AI 피트니스 플랫폼
+## 대표 프로젝트
 
-팀 저장소: encore-ai-campus/mlo-02-p1-team4
-배포 주소: https://netfit-production.onrender.com
-핵심 기여 및 엔지니어링 성과:
-월 0원 비용의 무중단 듀얼 AI: Groq LLaMA 3.3(0.8s) + Google Gemini(0.1s) 자동 폴백 라우터 및 RAG 지식 주입
-4.4만 건 공공데이터 정제 파이프라인: 20.3%(9,039건) 결측치 격리 및 Soft Delete를 통한 외래키(FK) 100% 무손실 보존
-공공데이터 한계 극복: 시설명/유형 및 요일/시각 연산 기반 실시간 운영시간 및 월요일 정기휴무 판별 엔진
-102개 자동화 단위 테스트 전수 통과: 100% Pass (36.4s)
-🏥 Featured Project 2: 외래 EMR 메달리온 데이터 파이프라인 & 프로세스 최적화
+**HDFS 로그 이상 탐지 MLOps** · 5명, 팀장<br>
+서버 로그에서 이상을 찾고, 필요하면 모델을 다시 학습해 교체하는 시스템입니다. 판정 API, 데이터 송신기, 성능 측정을 맡았습니다.<br>
+[저장소](https://github.com/encore-ai-campus/mlo-02-p4-team3)
 
-1,157만 건 대용량 헬스케어 EMR 정제 및 추가 비용 0원의 의료 자원 순환 재배치 실증
+**선배: K-공연 가이드**<br>
+올림픽공원 공연 날의 하루 동선을 13개 언어로 보여 주는 웹 서비스입니다. Claude를 활용해 앱, 서버, 공공데이터 연동, 자동 배포를 만들었습니다.<br>
+[서비스 열기](https://sunbae-guide.vercel.app)
 
-팀 저장소: encore-ai-campus/mlo-02-p2-team3
-담당 영역: 환자 마스터(patients) 및 외래 예약(appointments, appointment_events) 데이터 파이프라인 총괄
-핵심 기여 및 엔지니어링 성과:
-대용량 EMR 데이터 품질(DQ) 전수 검증: 환자 마스터(29.1만) 및 사전 예약·이벤트(269.7만) 등 총 298.8만 건 정제 파이프라인 설계
-Zero-Drop 무손실 격리 및 2단계 부모키 연쇄 격리(Cascade Quarantine):
-시간 역전 이상치($\text{scheduled} < \text{booked}$) 2만 건 및 결측 예약 정밀 격리
-상위 예약 격리 시 하위 감사로그(59.6만 건)를 도미노 연쇄 격리하여 클린 DB 내 외래키(FK) 무결성 100.0% 달성 (고아 데이터 0건)
-레거시 단절 규명 및 비즈니스 임팩트:
-환자의 76.7%(22.1만 명)가 두 병원을 동시 이용함에도 명단이 분리된 문제를 규명하여 '단일 환자 마스터(Master ID)' 통합 근거 실증
-추가 비용 0원의 동일 진료과 1:1 순환 파견을 통해 외래 환자 대기시간 43.2% 단축(19.4분 ➔ 11.0분) 달성에 기여
-프로덕션 수준의 재현성 확보: 전체 MySQL 실버/DQ 데이터셋을 100MB 깃허브 제한에 맞춘 분할 CSV 및 원클릭 복구 스크립트(Database/build_db.sql) 패키징
+**요요: 2026 서울 야간경제 해커톤** · 5명, 본선 진출<br>
+밤에 빈자리가 있는 가게와 근처 손님을 이어 주는 웹 서비스입니다. DB, 추천 규칙, 도착 인증, 공공데이터 연동을 맡았습니다.<br>
+[저장소](https://github.com/jobless-fish/yoyo-night-econ-HT) · [데모](https://jobless-fish.github.io/yoyo-night-econ-HT/demo.html)
+
+**코딱지** · 4명<br>
+자료구조, 알고리즘, SQL을 3D 섬과 미니게임으로 배우는 교육용 게임입니다. 3D 월드와 미니게임, 회원 로그인과 클라우드 세이브, 학습 기록 전송을 맡았습니다.<br>
+[저장소](https://github.com/junbum8398-blip/kkodakji) · [게임 페이지](https://kingdoms1212.itch.io/kkotackji)
+
+## 사용한 기술
+
+Python, FastAPI, PostgreSQL, Node.js, TypeScript, React, Docker, GitHub Actions
