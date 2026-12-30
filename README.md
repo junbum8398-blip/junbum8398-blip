@@ -27,4 +27,10 @@
 
 ## 사용한 기술
 
-Python, FastAPI, PostgreSQL, Node.js, TypeScript, React, Docker, GitHub Actions
+- **언어:** Python, TypeScript, JavaScript, GDScript, HTML/CSS
+- **서버:** FastAPI, Django, Node.js
+- **화면·앱·게임:** React, React Native(Expo), Three.js, Streamlit, Godot 4
+- **DB:** PostgreSQL, MySQL, SQLite, MongoDB, Redis
+- **데이터·MLOps:** Kafka, Spark, Delta Lake, Airflow, MLflow
+- **배포·운영:** Docker, Kubernetes, GitHub Actions, Vercel, Git
+- **AI:** Claude, Gemini API
