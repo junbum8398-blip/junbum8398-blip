@@ -20,7 +20,7 @@
 
 **코딱지** · 4명<br>
 자료구조, 알고리즘, SQL을 3D 섬과 미니게임으로 배우는 교육용 게임입니다. 3D 월드와 미니게임, 회원 로그인과 클라우드 세이브, 학습 기록 전송을 맡았습니다.<br>
-[저장소](https://github.com/junbum8398-blip/kkodakji) · [게임 페이지](https://kingdoms1212.itch.io/kkotackji)
+[저장소](https://github.com/junbum8398-blip/kkodakji)
 
 ## 사용한 기술
 
