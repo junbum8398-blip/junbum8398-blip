@@ -3,7 +3,6 @@
 궁금한 것은 직접 해 보며 배우고, 맡은 일은 끝까지 해 보려고 합니다.
 
 - 이메일: junbum8398@gmail.com
-- 포트폴리오: [웹에서 보기](https://junbum-portfolio.vercel.app)
 
 ## 대표 프로젝트
 
